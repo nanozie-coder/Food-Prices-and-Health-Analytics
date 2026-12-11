@@ -1,0 +1,44 @@
+{
+  "name": "IFPH - Food Security Intelligence",
+  "dataColors": [
+    "#2DD4BF",
+    "#FB923C",
+    "#60A5FA",
+    "#A78BFA",
+    "#94A3B8",
+    "#EF4444",
+    "#EAB308",
+    "#22C55E"
+  ],
+  "background": "#0B1929",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#2DD4BF",
+  "good": "#2DD4BF",
+  "neutral": "#EAB308",
+  "bad": "#EF4444",
+  "maximum": "#EF4444",
+  "center": "#EAB308",
+  "minimum": "#2DD4BF",
+  "textClasses": {
+    "callout": {
+      "fontSize": 30,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#94A3B8"
+    }
+  }
+}
