@@ -1,0 +1,6 @@
+Country,Country_Code,Total_Records,Expected_Months,Available_Months,Missing_Months,Months_With_Inflation,Coverage_Percentage
+Nigeria,NGA,4440,60,60,0,60,100.0
+Benin,BEN,3120,60,60,0,60,100.0
+Niger,NER,4800,60,60,0,60,100.0
+Cameroon,CMR,5040,60,60,0,60,100.0
+Chad,TCD,4440,60,60,0,60,100.0

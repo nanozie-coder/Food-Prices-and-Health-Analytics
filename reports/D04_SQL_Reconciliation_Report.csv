@@ -1,0 +1,6 @@
+Table,Expected_Records,Actual_Records,Status
+analytics.DimCountry,5,5,Passed
+analytics.DimYear,8,8,Passed
+analytics.FactCountryAnnual,40,40,Passed
+analytics.FactMonthlyInflation,480,480,Passed
+analytics.FactMarketFoodPrices,34944,34944,Passed

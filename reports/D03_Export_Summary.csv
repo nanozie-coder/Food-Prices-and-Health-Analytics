@@ -1,0 +1,6 @@
+File,Records,Columns,Size_MB
+D03_Fact_Country_Annual_2017_2024.csv,40,24,0.009
+D03_Fact_Country_Annual_2020_2024.csv,25,24,0.006
+D03_Fact_Country_Monthly_Inflation.csv,480,12,0.037
+D03_Fact_Market_Food_Prices.csv,34944,155,12.428
+D03_Fact_Annual_Inflation.csv,40,8,0.002

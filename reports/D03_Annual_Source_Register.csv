@@ -1,0 +1,5 @@
+Indicator,Source_File,Records,Start_Year,End_Year
+Healthy_Diet_Cost,01_Data\Raw\D02_Downloaded_Data\cost-healthy-diet\cost-healthy-diet.csv,40,2017,2024
+Diet_Unaffordability_Pct,01_Data\Raw\D02_Downloaded_Data\food-prices\share-of-population-that-cannot-afford-a-healthy-diet.csv,40,2017,2024
+Population_Unable_To_Afford,01_Data\Raw\D02_Downloaded_Data\number-healthy-diet-unaffordable\number-healthy-diet-unaffordable.csv,40,2017,2024
+Undernourishment_Pct,01_Data\Raw\D02_Downloaded_Data\prevalence-of-undernourishment\prevalence-of-undernourishment.csv,40,2017,2024

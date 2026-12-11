@@ -1,0 +1,5 @@
+Table,Python_Records,SQL_Records,Status
+staging.CountryAnnual,40,40,Passed
+staging.CountryMonthlyInflation,480,480,Passed
+staging.MarketFoodPrices,34944,34944,Passed
+staging.AnnualInflation,40,40,Passed
