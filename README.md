@@ -175,3 +175,13 @@ D01–D09 analytical work and final deliverables completed. D10 repository docum
 **Ndubuisi Anozie** — Applied data analytics, business intelligence and evidence-informed decision support.
 
 Developed as part of the AMDOR Analytics Internship, December 2026.
+
+---
+
+## Intellectual Property & Commercial Licensing
+
+© 2026 Ndubuisi Anozie. All rights reserved in original materials authored and owned by Ndubuisi Anozie. Third-party and contributor rights, existing licences and applicable law remain unaffected.
+
+Educational, internship and collaborative materials remain subject to their respective ownership and authorisation requirements.
+
+For authorised reuse or commercial licensing, contact the repository owner. See [LICENSE.md](LICENSE.md).
